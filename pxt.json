@@ -10,11 +10,7 @@
     "files": [
         "main.blocks",
         "main.ts",
-        "README.md",
-        "01-smarttopf-minimal.md",
-        "test-a.md",
-        "test-b.md",
-        "test-c.md"
+        "README.md"
     ],
     "testFiles": [
         "test.ts"
