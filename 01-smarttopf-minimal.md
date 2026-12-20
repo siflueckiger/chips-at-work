@@ -23,7 +23,7 @@ basic.forever(function () {
 
 mach ma jjjkk
 
-![hezt ja](bilder/01-smarttopf-minimal/9ab68e57-477087e3.png)
+![hezt ja](https://raw.githubusercontent.com/siflueckiger/chips-at-work/master/bilder/01-smarttopf-minimal/9ab68e57-477087e3.png)
 
 ```blocks
 basic.showLeds(`
